@@ -1,0 +1,39 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Données (trop volumineuses)
+data/olist/*.csv
+data/olist/*.zip
+
+# JARs (fichiers volumineux)
+jars/*.jar
+
+# Volumes Docker (ne pas versionner)
+minio_data/
+postgres_data/
+iceberg_data/
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# Backups
+superset_backup*.db
+
+# Environnement
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp

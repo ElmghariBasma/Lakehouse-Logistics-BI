@@ -1,0 +1,14 @@
+FROM apache/superset:latest
+
+USER root
+
+ENV PYTHONPATH=/usr/local/lib/python3.10/site-packages
+
+# Désinstaller SQLAlchemy et réinstaller une version compatible
+RUN pip uninstall -y sqlalchemy && \
+    pip install --no-cache-dir \
+    sqlalchemy==1.4.46 \
+    sqlalchemy-trino \
+    trino
+
+USER superset
