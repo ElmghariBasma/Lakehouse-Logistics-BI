@@ -170,7 +170,7 @@ lakehouse-logistique/
 ## 📸 Captures d'écran
 
 **Dashboard Superset**  
-![Dashboard](docs/images/logistique-e-commerce_dashboard.png)
+![Dashboard](docs/images/logistique-e-commerce_dashboard.jpg)
 
 **MinIO Console**  
 ![MinIO](docs/images/minio.png)
